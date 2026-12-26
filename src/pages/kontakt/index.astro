@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Kontakt i upit za izradu web stranice" description="Pošaljite upit za izradu web stranice, web shopa, redizajn ili SEO optimizaciju. Opišite projekt i javit ćemo vam se.">
+<section class="inner-hero compact-hero"><div class="container"><div class="eyebrow"><span class="eyebrow-dot"></span>Razgovarajmo</div><h1>Recite nam što<br/><span class="muted-heading">želite izgraditi.</span></h1><p class="lead">Ne morate imati sve odgovore. Dovoljno je da nam ukratko opišete ideju i cilj.</p></div></section>
+<section class="section"><div class="container contact-layout"><div class="contact-aside"><span class="eyebrow">Prvi korak</span><h2>Jasan upit. Smislen prijedlog.</h2><p>Opišite što vam treba, kakvu web stranicu zamišljate i imate li već postojeću domenu ili sadržaj.</p><div class="contact-note"><span>✳</span><p><b>Powered by BrandistiQ</b><br/>Web dizajn i razvoj digitalnih rješenja.</p></div><p class="contact-email-note">Kontaktni podaci i poslovni identitet bit će uneseni prije javne objave.</p></div>
+<form class="contact-form" name="upit-za-web-dizajn" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/hvala/">
+  <input type="hidden" name="form-name" value="upit-za-web-dizajn" />
+  <p class="hidden"><label>Ne ispunjavajte ovo polje <input name="bot-field" /></label></p>
+  <div class="form-row"><label>Ime i prezime<input name="name" autocomplete="name" required placeholder="Kako se zovete?" /></label><label>E-mail<input type="email" name="email" autocomplete="email" required placeholder="ime@tvrtka.hr" /></label></div>
+  <div class="form-row"><label>Tvrtka ili obrt <span>(nije obavezno)</span><input name="company" autocomplete="organization" placeholder="Naziv poslovanja" /></label><label>Vrsta projekta<select name="project-type" required><option value="">Odaberite</option><option>Nova poslovna web stranica</option><option>Web shop</option><option>Redizajn postojeće stranice</option><option>SEO optimizacija</option><option>Landing stranica</option><option>Održavanje</option><option>Nešto drugo</option></select></label></div>
+  <label>Opišite projekt<textarea name="message" rows="6" required placeholder="Što želite postići? Imate li postojeću web stranicu? Koje funkcionalnosti su vam važne?"></textarea></label>
+  <label class="consent"><input type="checkbox" name="privacy-consent" value="yes" required /><span>Pročitao/la sam <a href="/privatnost/">politiku privatnosti</a> i pristajem na obradu podataka radi odgovora na upit.</span></label>
+  <button class="button" type="submit">Pošalji upit <span>↗</span></button><p class="form-footnote">Slanjem obrasca ne nastaje obveza narudžbe.</p>
+</form></div></section>
+</BaseLayout>

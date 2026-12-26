@@ -1,0 +1,18 @@
+---
+import { site } from '../data/site';
+const { title, description = site.description, canonical, noindex = false, type = 'website' } = Astro.props;
+const canonicalUrl = canonical ? new URL(canonical, site.domain).toString() : new URL(Astro.url.pathname, site.domain).toString();
+---
+<title>{title} | Web Dizajn</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl} />
+<meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
+<meta property="og:type" content={type} />
+<meta property="og:locale" content="hr_HR" />
+<meta property="og:site_name" content="Web Dizajn" />
+<meta property="og:title" content={`${title} | Web Dizajn`} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={`${site.domain}/assets/og-cover.svg`} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#f6f7f5" />

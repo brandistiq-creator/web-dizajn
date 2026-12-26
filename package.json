@@ -1,0 +1,29 @@
+{
+  "name": "web-dizajn-premium",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "studio": "sanity dev --config sanity.config.ts",
+    "studio:build": "sanity build --config sanity.config.ts",
+    "studio:deploy": "sanity deploy --config sanity.config.ts"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "@sanity/astro": "^4.1.2",
+    "astro": "^7.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.19.3"
+  }
+}

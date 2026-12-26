@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const steps = [{n:'01',t:'Uvodni razgovor',d:'Razumijemo vaše poslovanje, cilj projekta, publiku i što bi za vas bio uspjeh.'},{n:'02',t:'Struktura i sadržaj',d:'Planiramo stranice, navigaciju, ključne poruke i sadržaj koji korisniku olakšava odluku.'},{n:'03',t:'Dizajn i razvoj',d:'Izrađujemo vizualni smjer i pretvaramo ga u brzu, dostupnu i responzivnu web stranicu.'},{n:'04',t:'Testiranje i objava',d:'Provjeravamo sve važne prikaze, obrasce, linkove, osnovni SEO i tehničke postavke.'},{n:'05',t:'Podrška i rast',d:'Nakon objave možete nastaviti uređivati sadržaj, dodavati stranice i nadograđivati funkcionalnosti.'}];
+---
+<BaseLayout title="Proces izrade web stranice" description="Upoznajte jasan proces: analiza, planiranje, dizajn, razvoj, testiranje, objava i podrška.">
+<section class="inner-hero compact-hero"><div class="container"><div class="eyebrow"><span class="eyebrow-dot"></span>Način suradnje</div><h1>Jasan proces.<br/><span class="muted-heading">Bez neugodnih iznenađenja.</span></h1><p class="lead">Znate što slijedi, što je uključeno i koje odluke trebamo donijeti zajedno.</p></div></section>
+<section class="section"><div class="container timeline">{steps.map(s=><article class="timeline-item"><span>{s.n}</span><div><h2>{s.t}</h2><p>{s.d}</p></div></article>)}</div></section>
+<section class="section section-tint"><div class="container cta-panel"><div><span class="eyebrow eyebrow-light">Krenimo</span><h2>Prvi korak je jednostavan razgovor.</h2><p>Recite nam što želite postići i pomoći ćemo definirati pravi opseg projekta.</p></div><a class="button button-light" href="/kontakt/">Kontaktiraj nas ↗</a></div></section>
+</BaseLayout>

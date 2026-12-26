@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { services } from '../../data/site';
+---
+<BaseLayout title="Usluge web dizajna i izrade web stranica" description="Pregled usluga: izrada poslovnih web stranica, web dizajn, web shopovi, redizajn, SEO optimizacija i održavanje.">
+<section class="inner-hero compact-hero"><div class="container"><div class="eyebrow"><span class="eyebrow-dot"></span>Što radimo</div><h1>Usluge koje povezuju<br/><span class="muted-heading">dizajn i poslovni cilj.</span></h1><p class="lead">Od prve prezentacijske stranice do naprednijeg digitalnog rješenja. Odabiremo tehnologiju i opseg prema stvarnim potrebama projekta.</p></div></section>
+<section class="section"><div class="container services-grid">{services.map((service) => <a class="service-card" href={service.slug}><span class="service-no">{service.number}</span><div class="service-arrow">↗</div><h3>{service.title}</h3><p>{service.description}</p><div class="service-tags">{service.tags.map(tag => <span>{tag}</span>)}</div></a>)}</div></section>
+</BaseLayout>
