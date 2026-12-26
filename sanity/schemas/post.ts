@@ -8,6 +8,7 @@ export const post = defineType({
     defineField({ name: 'coverImage', title: 'Naslovna fotografija', type: 'image', options: { hotspot: true } }),
     defineField({ name: 'body', title: 'Sadržaj', type: 'array', of: [{ type: 'block' }, { type: 'image', options: { hotspot: true } }] }),
     defineField({ name: 'category', title: 'Kategorija', type: 'string' }),
+    defineField({ name: 'isPublished', title: 'Objavljeno', type: 'boolean', initialValue: false }),
     defineField({ name: 'publishedAt', title: 'Datum objave', type: 'datetime' }),
     defineField({ name: 'seoTitle', title: 'SEO naslov', type: 'string' }),
     defineField({ name: 'seoDescription', title: 'SEO opis', type: 'text', rows: 3 }),

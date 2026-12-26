@@ -49,3 +49,7 @@ Napomena: početna frontend verzija koristi ugrađene početne podatke, tako da 
 - `src/styles` — dizajn sustav
 - `sanity` — CMS konfiguracija i sheme
 - `public` — statički resursi
+
+
+## Sanity CMS
+Pogledaj `CMS-SETUP.md` za povezivanje CMS-a, seedanje početnog sadržaja i Netlify build hook. CMS dohvat za naslovnicu, usluge, portfolio i blog popis je implementiran uz fallback sadržaj.

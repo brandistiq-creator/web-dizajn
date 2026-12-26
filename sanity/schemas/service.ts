@@ -7,6 +7,7 @@ export const service = defineType({
     defineField({ name: 'shortDescription', title: 'Kratki opis', type: 'text', rows: 3 }),
     defineField({ name: 'description', title: 'Detaljan opis', type: 'array', of: [{ type: 'block' }] }),
     defineField({ name: 'startingPrice', title: 'Početna cijena (EUR)', type: 'number' }),
+    defineField({ name: 'isPublished', title: 'Objavljeno', type: 'boolean', initialValue: true }),
     defineField({ name: 'isFeatured', title: 'Istaknuta usluga', type: 'boolean', initialValue: false }),
     defineField({ name: 'seoTitle', title: 'SEO naslov', type: 'string' }),
     defineField({ name: 'seoDescription', title: 'SEO opis', type: 'text', rows: 3 }),

@@ -11,6 +11,7 @@ export const project = defineType({
     defineField({ name: 'coverImage', title: 'Naslovna slika', type: 'image', options: { hotspot: true } }),
     defineField({ name: 'gallery', title: 'Galerija', type: 'array', of: [{ type: 'image', options: { hotspot: true } }] }),
     defineField({ name: 'websiteUrl', title: 'Poveznica na stranicu', type: 'url' }),
+    defineField({ name: 'isPublished', title: 'Objavljeno', type: 'boolean', initialValue: true }),
     defineField({ name: 'publishedAt', title: 'Datum objave', type: 'datetime' }),
   ],
 });

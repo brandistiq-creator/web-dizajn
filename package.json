@@ -10,7 +10,8 @@
     "check": "astro check",
     "studio": "sanity dev --config sanity.config.ts",
     "studio:build": "sanity build --config sanity.config.ts",
-    "studio:deploy": "sanity deploy --config sanity.config.ts"
+    "studio:deploy": "sanity deploy --config sanity.config.ts",
+    "cms:seed": "node scripts/seed-sanity.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
@@ -19,7 +20,8 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sanity": "^7.1.0",
-    "styled-components": "^6.7.0"
+    "styled-components": "^6.7.0",
+    "@sanity/client": "^7.11.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

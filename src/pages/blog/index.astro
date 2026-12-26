@@ -1,5 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPosts } from '../../lib/sanity';
+const cmsPostsRaw = await getPosts();
+const cmsPosts = cmsPostsRaw.map((post) => ({ ...post, date: post.publishedAt ? new Date(post.publishedAt).toLocaleDateString('hr-HR') : 'Vodič' }));
 const posts = [
 {date:'Vodič',category:'Planiranje',title:'Koliko košta izrada web stranice u Hrvatskoj?',text:'Koje stavke utječu na cijenu, što je uključeno u ponudu i kako uspoređivati različite izvođače?',slug:'koliko-kosta-izrada-web-stranice'},
 {date:'Vodič',category:'SEO',title:'Zašto web stranica nema posjetitelje s Googlea?',text:'Provjerite tehničku ispravnost, sadržaj, indeksiranje i namjeru pretraživanja prije nego što krenete u nove objave.',slug:'zasto-web-stranica-nema-posjetitelje'},
@@ -8,5 +11,5 @@ const posts = [
 ---
 <BaseLayout title="Vodiči o web dizajnu, SEO-u i izradi web stranica" description="Praktični savjeti o izradi web stranica, SEO optimizaciji, digitalnom nastupu i poslovanju na internetu.">
 <section class="inner-hero compact-hero"><div class="container"><div class="eyebrow"><span class="eyebrow-dot"></span>Znanje koje pomaže</div><h1>Bolje odluke počinju<br/><span class="muted-heading">dobrim informacijama.</span></h1><p class="lead">Praktični vodiči o web dizajnu, izradi stranica, SEO-u i digitalnom nastupu malih poduzetnika.</p></div></section>
-<section class="section"><div class="container blog-grid">{posts.map((post,i)=><article class="blog-card"><div class={`blog-art blog-art-${i+1}`}><span>WEB / NOTES</span><b>0{i+1}</b></div><div class="blog-meta"><span>{post.category}</span><span>{post.date}</span></div><h2>{post.title}</h2><p>{post.text}</p><a class="under-link" href={`/blog/${post.slug}/`}>Pročitaj vodič <span>↗</span></a></article>)}</div></section>
+<section class="section"><div class="container blog-grid">{(cmsPosts.length ? cmsPosts : posts).map((post,i)=><article class="blog-card"><div class={`blog-art blog-art-${i+1}`}><span>WEB / NOTES</span><b>0{i+1}</b></div><div class="blog-meta"><span>{post.category}</span><span>{post.date}</span></div><h2>{post.title}</h2><p>{post.excerpt || post.text}</p><a class="under-link" href={`/blog/${post.slug}/`}>Pročitaj vodič <span>↗</span></a></article>)}</div></section>
 </BaseLayout>
