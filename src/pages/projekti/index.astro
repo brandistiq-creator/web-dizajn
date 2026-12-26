@@ -5,5 +5,5 @@ import { projects } from '../../data/site';
 ---
 <BaseLayout title="Portfolio web stranica i digitalnih projekata" description="Pogledajte odabrane primjere web stranica, digitalnih proizvoda i poslovnih rješenja.">
 <section class="inner-hero compact-hero"><div class="container"><div class="eyebrow"><span class="eyebrow-dot"></span>Odabrani radovi</div><h1>Ideje pretvorene<br/><span class="muted-heading">u digitalna iskustva.</span></h1><p class="lead">Portfolio ćemo postupno proširivati stvarnim projektima, prikazima i studijama slučaja. Svaki projekt pokazuje konkretan problem, pristup i izvedbu.</p></div></section>
-<section class="section"><div class="container projects-grid projects-grid-light">{projects.map((project, i) => <ProjectCard project={project} index={i} />)}</div><p class="portfolio-note">Napomena: početni prikazi služe kao vizualni placeholderi. Prije javne objave zamijenit ćemo ih stvarnim screenshotovima i provjerenim opisima projekata.</p></div></section>
+<section class="section"><div class="container"><div class="projects-grid projects-grid-light">{projects.map((project, i) => <ProjectCard project={project} index={i} />)}</div><p class="portfolio-note">Napomena: početni prikazi služe kao vizualni placeholderi. Prije javne objave zamijenit ćemo ih stvarnim screenshotovima i provjerenim opisima projekata.</p></div></section>
 </BaseLayout>
