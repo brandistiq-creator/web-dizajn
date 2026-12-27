@@ -1,12 +1,25 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
-import { projects as fallbackProjects } from '../../data/site';
+import { buildPortfolio } from '../../data/portfolio';
 import { getProjects } from '../../lib/sanity';
 const cmsProjects = await getProjects();
-const projects = cmsProjects.length ? cmsProjects.map((item) => ({ name: item.title, category: item.clientType || 'Projekt', description: item.summary || '', tone: 'mint', label: item.clientType || 'Projekt' })) : fallbackProjects;
+const projects = buildPortfolio(cmsProjects);
 ---
-<BaseLayout title="Portfolio web stranica i digitalnih projekata" description="Pogledajte odabrane primjere web stranica, digitalnih proizvoda i poslovnih rješenja.">
-<section class="inner-hero compact-hero"><div class="container"><div class="eyebrow"><span class="eyebrow-dot"></span>Odabrani radovi</div><h1>Ideje pretvorene<br/><span class="muted-heading">u digitalna iskustva.</span></h1><p class="lead">Ovdje predstavljamo projekte i digitalna rješenja. Sadržaj portfolija može se uređivati u administraciji.</p></div></section>
-<section class="section"><div class="container"><div class="projects-grid projects-grid-light">{projects.map((project, i) => <ProjectCard project={project} index={i} />)}</div></div></section>
+<BaseLayout title="Odabrani web projekti | Web Dizajn" description="Pogledajte odabrane web stranice i digitalne projekte koje smo dizajnirali i razvili. Portfolio se kontinuirano nadopunjuje novim radovima.">
+  <section class="inner-hero compact-hero portfolio-hero">
+    <div class="container">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Odabrani radovi</div>
+      <h1>Različite ideje.<br/><span class="muted-heading">Promišljena digitalna rješenja.</span></h1>
+      <p class="lead">Izdvajamo projekte koji pokazuju različite pristupe dizajnu, sadržaju i razvoju web stranica. Ovo je izbor radova, a portfolio se kontinuirano nadopunjuje.</p>
+    </div>
+  </section>
+  <section class="section portfolio-section">
+    <div class="container">
+      <div class="portfolio-intro"><span>Izbor radova</span><span>Web dizajn · Razvoj · Digitalna iskustva</span></div>
+      <div class="projects-grid projects-grid-light portfolio-grid">{projects.map((project, i) => <ProjectCard project={project} index={i} />)}</div>
+      <p class="portfolio-note">Prikazani radovi predstavljaju odabrane primjere. Novi projekti dodaju se u portfolio kako nastaju.</p>
+    </div>
+  </section>
+  <section class="section section-tint"><div class="container cta-panel"><div><span class="eyebrow eyebrow-light">Vaš sljedeći projekt</span><h2>Imate ideju koju želite pretvoriti u web iskustvo?</h2><p>Recite nam što želite postići. Zajedno ćemo pronaći pravi smjer.</p></div><a class="button button-light" href="/kontakt/">Razgovarajmo <span>↗</span></a></div></section>
 </BaseLayout>

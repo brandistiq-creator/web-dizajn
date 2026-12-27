@@ -19,7 +19,7 @@ export async function getServices() {
 }
 
 export async function getProjects() {
-  try { return await sanityClient.fetch(`*[_type == "project" && isPublished != false] | order(publishedAt desc) { _id, title, "slug": slug.current, clientType, summary, websiteUrl, "imageUrl": coverImage.asset->url }`); }
+  try { return await sanityClient.fetch(`*[_type == "project" && isPublished != false] | order(publishedAt desc) { _id, title, "slug": slug.current, clientType, summary, websiteUrl, "imageUrl": coverImage.asset->url, "galleryUrls": gallery[].asset->url }`); }
   catch (error) { console.error('Sanity projects fetch failed:', error); return []; }
 }
 
