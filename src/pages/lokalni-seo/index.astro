@@ -1,0 +1,32 @@
+---
+import SEOServiceLanding from '../../components/SEOServiceLanding.astro';
+const benefits = [
+  { title: 'Lokalna namjera pretraživanja', text: 'Prepoznajemo upite u kojima korisnici traže uslugu u određenom gradu, naselju ili blizini.' },
+  { title: 'Google Business Profile', text: 'Pomažemo urediti relevantne informacije, kategorije, usluge i način predstavljanja stvarnog poslovanja.' },
+  { title: 'Lokalni sadržaj', text: 'Izrađujemo korisne stranice i informacije o području rada, bez generičkih kopija za svaku lokaciju.' },
+  { title: 'Dosljednost podataka', text: 'Provjeravamo podudarnost naziva, adrese, telefona i ostalih važnih poslovnih podataka.' },
+];
+const sections = [
+  { title: 'Što je lokalni SEO?', text: 'Lokalni SEO obuhvaća aktivnosti koje pomažu poslovanju da se prikaže korisnicima koji traže proizvode ili usluge na određenom području. Važnu ulogu imaju relevantnost stranice, udaljenost i prepoznatljivost poslovanja, kao i kvaliteta informacija koje korisnik može provjeriti.' },
+  { title: 'Web stranica i Google Business Profile rade zajedno.', text: 'Poslovni profil ne zamjenjuje kvalitetnu web stranicu. Web stranica detaljnije objašnjava usluge, cijene ili način rada, dok poslovni profil može prikazati osnovne informacije, recenzije i lokacijske podatke. Oba izvora trebaju biti točna i međusobno usklađena.' },
+  { title: 'Za koje djelatnosti lokalni SEO ima smisla?', text: 'Posebno je koristan za uslužne djelatnosti, obrte, salone, ordinacije, ugostitelje, servise i trgovine koje posluju na određenom području. Strategija ovisi o tome dolaze li kupci na lokaciju ili poduzetnik pruža uslugu na terenu.' },
+];
+const steps = [
+  { title: 'Provjera profila', text: 'Pregledavamo postojeće poslovne podatke, kategorije i vidljivost.' },
+  { title: 'Lokalna analiza', text: 'Istražujemo upite, konkurenciju i područja na kojima ima smisla graditi prisutnost.' },
+  { title: 'Usklađivanje', text: 'Poboljšavamo web sadržaj, kontaktne informacije i relevantne lokalne signale.' },
+  { title: 'Razvoj', text: 'Pratimo rezultate i unapređujemo sadržaj prema stvarnim pitanjima kupaca.' },
+];
+const faq = [
+  { q: 'Je li Google Business Profile besplatan?', a: 'Da, izrada i upravljanje Google Business Profileom dostupni su bez naknade. Moguće je angažirati stručnjaka za postavljanje, optimizaciju i održavanje profila.' },
+  { q: 'Mogu li imati lokalni SEO ako radim na terenu?', a: 'Da. Poduzeća koja poslužuju korisnike na njihovoj lokaciji mogu imati profil uslužnog područja ako ispunjavaju Googleova pravila. Kućnu adresu koja nije mjesto primanja klijenata ne treba javno prikazivati.' },
+  { q: 'Jesu li recenzije važne?', a: 'Korisne su za povjerenje korisnika i dio su lokalnog ekosustava. Treba tražiti iskrene recenzije stvarnih kupaca i odgovarati profesionalno, bez kupovanja ili lažiranja ocjena.' },
+  { q: 'Trebam li zasebnu stranicu za svaki grad?', a: 'Samo ako ondje stvarno poslujete i možete pružiti jedinstvene informacije. Za mnoga poslovanja kvalitetna stranica područja rada bolja je od deset gotovo jednakih gradskih stranica.' },
+];
+const related = [
+  { href: '/seo-optimizacija-zagreb/', title: 'SEO optimizacija Zagreb', text: 'Lokalna SEO podrška za zagrebačko tržište.', label: 'Zagreb' },
+  { href: '/seo-optimizacija/', title: 'SEO optimizacija', text: 'Cjelovita SEO strategija za web stranice.', label: 'Glavna usluga' },
+  { href: '/seo-za-obrte-i-male-poduzetnike/', title: 'SEO za obrte', text: 'Praktična vidljivost za manje poslovne sustave.', label: 'Mali biznis' },
+];
+---
+<SEOServiceLanding eyebrow="Lokalna vidljivost" title="Lokalni SEO koji pomaže kupcima pronaći vaše poslovanje." description="Povežite svoju web stranicu, Google Business Profile i lokalne pretrage u jasnu strategiju za privlačenje relevantnih kupaca." intro="Kada netko traži uslugu u svojoj blizini, važno je da brzo pronađe točne informacije i razlog zašto vam može vjerovati." benefits={benefits} sections={sections} steps={steps} faq={faq} related={related} seoTitle="Lokalni SEO i Google Business Profile | BrandistiQ" seoDescription="Lokalni SEO za obrte i tvrtke u Hrvatskoj. Optimizacija web stranice, Google Business Profile i lokalnih poslovnih podataka." canonical="/lokalni-seo/" />

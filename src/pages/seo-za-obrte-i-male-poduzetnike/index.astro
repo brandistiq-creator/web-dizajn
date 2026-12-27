@@ -1,0 +1,32 @@
+---
+import SEOServiceLanding from '../../components/SEOServiceLanding.astro';
+const benefits = [
+  { title: 'Prioriteti prema budžetu', text: 'Usmjeravamo se na aktivnosti koje imaju najviše smisla za veličinu i ciljeve vašeg poslovanja.' },
+  { title: 'Jasne uslužne stranice', text: 'Pomažemo predstaviti što radite, kome pomažete, gdje poslujete i kako izgleda suradnja.' },
+  { title: 'Lokalna i nacionalna vidljivost', text: 'Biramo lokalnu ili širu strategiju prema stvarnom području na kojem možete pružiti uslugu.' },
+  { title: 'Razumljivi izvještaji', text: 'Pratimo korisne pokazatelje i objašnjavamo što znače za vaše poslovanje, bez nepotrebnog žargona.' },
+];
+const sections = [
+  { title: 'SEO za male poduzetnike treba biti praktičan.', text: 'Mali poduzetnici često nemaju veliki marketinški tim ni neograničen budžet. Zato je važno odrediti nekoliko najvažnijih usluga, razumjeti kako ih kupci traže i prvo urediti stranice koje mogu donijeti relevantne upite. Velik broj objava nije zamjena za dobru ponudu i jasnu prezentaciju.' },
+  { title: 'Što je najvažnije na web stranici obrta?', text: 'Posjetitelj treba brzo razumjeti koju uslugu nudite, na kojem području radite, po čemu se razlikujete i kako vas može kontaktirati. SEO sadržaj treba podržati tu odluku, a ne zatrpati stranicu ponavljanjem ključnih riječi.', points: ['Jasan opis glavnih usluga.', 'Područje rada i stvarni kontaktni podaci.', 'Primjeri projekata, fotografije ili reference uz dopuštenje.', 'Odgovori na česta pitanja kupaca.', 'Jednostavan kontaktni obrazac i poziv na akciju.'] },
+  { title: 'Postupni rast bez nepotrebnih troškova.', text: 'Početna strategija može obuhvatiti tehničku provjeru, istraživanje ključnih riječi i optimizaciju nekoliko najvažnijih stranica. Nakon toga širimo sadržaj prema podacima i upitima koji pokazuju stvarni interes. Tako ulaganje raste zajedno s poslovanjem.' },
+];
+const steps = [
+  { title: 'Upoznajemo obrt', text: 'Razumijemo usluge, kupce, lokaciju i poslovne ciljeve.' },
+  { title: 'Biramo prioritete', text: 'Određujemo najvažnije stranice i pretrage koje vrijedi pokriti.' },
+  { title: 'Uređujemo web', text: 'Poboljšavamo sadržaj, strukturu i tehničke temelje.' },
+  { title: 'Pratimo učinak', text: 'Mjerimo vidljivost i upite te predlažemo sljedeće korake.' },
+];
+const faq = [
+  { q: 'Treba li svakom obrtu SEO?', a: 'Ako potencijalni kupci traže vašu uslugu putem Googlea, SEO može biti koristan kanal. Opseg ulaganja treba prilagoditi vrijednosti usluge, konkurenciji i načinu na koji dolazite do kupaca.' },
+  { q: 'Mogu li sam pisati sadržaj za web stranicu?', a: 'Da. Vaše poznavanje djelatnosti i stvarnih pitanja kupaca velika je prednost. Možemo pomoći odrediti strukturu, urediti tekst i povezati ga s ključnim temama.' },
+  { q: 'Koliko trebam ulagati u SEO?', a: 'Ne postoji univerzalna cijena. Ovisi o broju stranica, konkurenciji, tehničkom stanju i količini rada. Početak može biti manji, fokusiran projekt s jasnim prioritetima.' },
+  { q: 'Je li SEO bolji od plaćenog oglašavanja?', a: 'To nisu nužno zamjene. Oglasi mogu donijeti posjete dok kampanja traje, a SEO gradi organsku prisutnost kroz vrijeme. Izbor ovisi o cilju, budžetu i brzini kojom trebate rezultate.' },
+];
+const related = [
+  { href: '/seo-optimizacija/', title: 'SEO optimizacija', text: 'Pogledajte cjelokupan pristup i područja rada.', label: 'Glavna usluga' },
+  { href: '/lokalni-seo/', title: 'Lokalni SEO', text: 'Za obrte koji rade na određenom području.', label: 'Lokalno' },
+  { href: '/seo-optimizacija-zagreb/', title: 'SEO Zagreb', text: 'Lokalna vidljivost za poslovanja u Zagrebu.', label: 'Zagreb' },
+];
+---
+<SEOServiceLanding eyebrow="SEO za male poduzetnike" title="SEO za obrte i male poduzetnike – jasno, praktično i postupno." description="Povećajte vidljivost svoje usluge na Googleu uz SEO plan prilagođen vašem obrtu, tržištu i budžetu." intro="Ne treba vam komplicirana SEO strategija. Treba vam jasan plan koji počinje od najvažnijih usluga i pitanja vaših kupaca." benefits={benefits} sections={sections} steps={steps} faq={faq} related={related} seoTitle="SEO za obrte i male poduzetnike | BrandistiQ" seoDescription="SEO za obrte i male poduzetnike u Hrvatskoj. Optimizacija uslužnih stranica, lokalna vidljivost i praktičan plan prema budžetu." canonical="/seo-za-obrte-i-male-poduzetnike/" />

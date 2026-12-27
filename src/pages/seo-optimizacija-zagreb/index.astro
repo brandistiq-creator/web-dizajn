@@ -1,0 +1,32 @@
+---
+import SEOServiceLanding from '../../components/SEOServiceLanding.astro';
+const benefits = [
+  { title: 'Lokalne ključne riječi', text: 'Istražujemo kako korisnici u Zagrebu traže vaše proizvode i usluge te koje upite vrijedi pokriti zasebnim stranicama.' },
+  { title: 'Uslužne stranice', text: 'Poboljšavamo sadržaj i strukturu stranica kako bi jasno objasnile što nudite, kome pomažete i kako vas kontaktirati.' },
+  { title: 'Google Business Profile', text: 'Provjeravamo usklađenost poslovnih podataka i mogućnosti za kvalitetniju lokalnu prisutnost, ako je profil primjenjiv na vaš model poslovanja.' },
+  { title: 'Lokalni signali povjerenja', text: 'Pomažemo jasno predstaviti područje rada, stvarne reference, kontaktne podatke i informacije važne lokalnim kupcima.' },
+];
+const sections = [
+  { eyebrow: 'Lokalno tržište', title: 'Da vas pronađu ljudi koji traže uslugu u Zagrebu.', text: 'Korisnici često uključuju naziv grada, naselja ili izraz „u blizini” kada traže lokalnog pružatelja usluge. Vaša web stranica treba jasno objasniti gdje poslujete, koje usluge nudite i kako izgleda suradnja. Nije dovoljno samo dodati riječ Zagreb u naslov – sadržaj mora biti koristan i konkretan.' },
+  { eyebrow: 'Područje rada', title: 'Zagreb i okolica, uz mogućnost suradnje diljem Hrvatske.', text: 'Lokalni SEO ima smisla kada je područje rada jasno definirano i odgovara stvarnoj dostupnosti usluge. Ako poslujete na području cijelog Zagreba ili okolnih gradova, to ćemo opisati transparentno. Nećemo stvarati lažne adrese ni predstavljati kvart kao fizičku poslovnicu ako ona ne postoji.' , points: ['Jasno navedene usluge i područje koje stvarno pokrivate.', 'Dosljedni kontaktni podaci na web stranici i poslovnim profilima.', 'Sadržaj koji odgovara na pitanja kupaca iz lokalnog tržišta.', 'Reference i projekti koje možete vjerodostojno prikazati.'] },
+  { eyebrow: 'Strategija', title: 'Ne treba svako zagrebačko naselje vlastitu SEO stranicu.', text: 'Stranice za Maksimir, Sesvete, Špansko ili Trešnjevku izrađujemo samo kada postoji dovoljno različitog i korisnog sadržaja. U suprotnom je kvalitetnija jedna snažna stranica za Zagreb nego niz gotovo identičnih stranica koje ne pomažu korisniku u odluci.' },
+];
+const steps = [
+  { title: 'Analiza tržišta', text: 'Definiramo vaše usluge, idealne kupce i stvarno područje poslovanja u Zagrebu i okolici.' },
+  { title: 'Istraživanje upita', text: 'Grupiramo lokalne pretrage prema namjeri i određujemo koje stranice imaju smisla.' },
+  { title: 'Optimizacija', text: 'Unapređujemo sadržaj, tehničke elemente, interne poveznice i lokalne podatke.' },
+  { title: 'Praćenje', text: 'Pratimo prikaze, klikove i upite te širimo sadržaj prema stvarnim rezultatima.' },
+];
+const faq = [
+  { q: 'Radite li SEO samo za tvrtke iz Zagreba?', a: 'Ne. Zagreb nam je važno lokalno tržište, ali SEO usluge nudimo i poslovanjima iz cijele Hrvatske.' },
+  { q: 'Može li moja tvrtka biti vidljiva u više zagrebačkih kvartova?', a: 'Može, ali nije potrebno automatski izrađivati stranicu za svaki kvart. Odabiremo strukturu prema stvarnim uslugama, području rada i jedinstvenim informacijama koje možemo ponuditi.' },
+  { q: 'Trebam li imati ured u Zagrebu za lokalni SEO?', a: 'Ne nužno za organsku web vidljivost. Međutim, Google Business Profile ima posebna pravila o lokacijama i uslužnim područjima. Nećemo navoditi virtualnu ili nepostojeću poslovnicu.' },
+  { q: 'Koliko košta SEO optimizacija u Zagrebu?', a: 'Cijena ovisi o veličini stranice, konkurenciji, tehničkom stanju i opsegu sadržajnih aktivnosti. Nakon početnog pregleda možemo predložiti konkretan opseg i ponudu.' },
+];
+const related = [
+  { href: '/seo-optimizacija/', title: 'SEO optimizacija', text: 'Pregled cjelokupne SEO usluge i načina suradnje.', label: 'Glavna usluga' },
+  { href: '/lokalni-seo/', title: 'Lokalni SEO', text: 'Detaljnije o lokalnoj vidljivosti i Google poslovnom profilu.', label: 'Lokalno' },
+  { href: '/seo-za-obrte-i-male-poduzetnike/', title: 'SEO za obrte', text: 'SEO pristup prilagođen malim poslovanjima.', label: 'Mali biznis' },
+];
+---
+<SEOServiceLanding eyebrow="SEO optimizacija · Zagreb" title="SEO optimizacija u Zagrebu za tvrtke koje žele biti pronađene." description="Povećajte lokalnu vidljivost na Googleu. Optimiziramo web stranice za zagrebačke obrte, tvrtke i uslužne djelatnosti – uz jasan plan i mjerljive korake." intro="Lokalna pretraga povezuje vašu ponudu s ljudima koji već traže uslugu u Zagrebu. Naš je zadatak učiniti tu vezu jasnom i korisnom." benefits={benefits} sections={sections} steps={steps} faq={faq} related={related} area="Zagreb i Hrvatska" seoTitle="SEO optimizacija Zagreb | Lokalni SEO za tvrtke – BrandistiQ" seoDescription="SEO optimizacija za tvrtke i obrte u Zagrebu. Lokalna vidljivost, Google Business Profile i sadržaj koji odgovara kupcima. Zatražite procjenu." canonical="/seo-optimizacija-zagreb/" />

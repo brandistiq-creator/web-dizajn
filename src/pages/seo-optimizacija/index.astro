@@ -1,7 +1,37 @@
 ---
-import ServicePage from '../../components/ServicePage.astro';
-const benefits = [{"title": "Tehnički SEO audit", "text": "Provjeravamo indeksiranje, statusne kodove, canonical, sitemap i mobilne probleme."}, {"title": "Istraživanje upita", "text": "Povezujemo namjeru pretraživanja s uslugama i sadržajem."}, {"title": "On-page optimizacija", "text": "Unapređujemo naslove, opise, hijerarhiju i interne poveznice."}, {"title": "Mjerenje i dorada", "text": "Pratimo Search Console podatke i predlažemo sljedeće korake."}];
-const steps = [{"title": "Analiza", "text": "Pregledamo postojeće stanje i podatke."}, {"title": "Prioriteti", "text": "Definiramo najvažnije tehničke i sadržajne zadatke."}, {"title": "Implementacija", "text": "Provodi se optimizacija na stranici."}, {"title": "Praćenje", "text": "Mjerimo rezultate i iterativno poboljšavamo sadržaj."}];
-const faq = [];
+import SEOServiceLanding from '../../components/SEOServiceLanding.astro';
+const benefits = [
+  { title: 'Tehnički SEO audit', text: 'Provjeravamo indeksiranje, statusne kodove, preusmjeravanja, canonical oznake, sitemap, mobilnu izvedbu i tehničke prepreke.' },
+  { title: 'Istraživanje ključnih riječi', text: 'Otkrivamo kako potencijalni kupci traže vaše usluge i grupiramo upite prema namjeri pretraživanja.' },
+  { title: 'On-page optimizacija', text: 'Unapređujemo naslove, opise, strukturu sadržaja, interne poveznice i jasnoću pojedinih stranica.' },
+  { title: 'Sadržaj i tematske cjeline', text: 'Planiramo korisne uslužne stranice i vodiče koji odgovaraju na stvarna pitanja vaše publike.' },
+  { title: 'Lokalna vidljivost', text: 'Pomažemo uskladiti web stranicu i poslovne podatke za korisnike koji traže usluge u svojoj okolini.' },
+  { title: 'Mjerenje i dorada', text: 'Pratimo Search Console podatke, organski promet i upite te prema njima određujemo sljedeće prioritete.' },
+];
+const sections = [
+  { eyebrow: 'Što je SEO', title: 'SEO je dugoročan rad na tome da vas pravi ljudi pronađu.', text: 'Optimizacija za tražilice obuhvaća tehničku kvalitetu web stranice, relevantnost sadržaja, razumljivu strukturu i korisničko iskustvo. Cilj nije privući bilo kakav promet, nego pomoći ljudima koji traže upravo ono što nudite da razumiju vašu ponudu i naprave sljedeći korak.' },
+  { eyebrow: 'Za koga je usluga', title: 'SEO za obrte, tvrtke i web trgovine.', text: 'Pristup prilagođavamo vrsti poslovanja, konkurenciji i resursima. Obrtu može biti najvažnija lokalna vidljivost i nekoliko kvalitetnih uslužnih stranica. Web trgovini važni su kategorije, proizvodi, filtriranje i tehničko upravljanje velikim brojem URL-ova. Tvrtki koja posluje na nacionalnom tržištu potrebna je jasna struktura usluga i sadržaj koji gradi povjerenje.' },
+  { eyebrow: 'Realna očekivanja', title: 'Bez obećanja prve pozicije – uz jasan plan rada.', text: 'Pozicije ovise o konkurenciji, stanju web stranice, kvaliteti ponude, sadržaju i mnogim drugim čimbenicima. Zato prije početka definiramo početno stanje, prioritete i način mjerenja. Rezultate promatramo kroz relevantne prikaze, klikove, upite i poslovne ciljeve, a ne kroz jednu izoliranu ključnu riječ.' },
+];
+const steps = [
+  { title: 'Uvodna analiza', text: 'Upoznajemo vaše poslovanje, ciljane kupce, postojeću web stranicu i dosadašnje rezultate.' },
+  { title: 'Istraživanje i plan', text: 'Mapiramo ključne teme, konkurenciju i tehničke prioritete te izrađujemo redoslijed aktivnosti.' },
+  { title: 'Optimizacija', text: 'Provodimo dogovorene tehničke, sadržajne i on-page izmjene.' },
+  { title: 'Mjerenje i razvoj', text: 'Pratimo podatke, prepoznajemo nove prilike i prilagođavamo plan.' },
+];
+const faq = [
+  { q: 'Koliko traje SEO optimizacija?', a: 'SEO nije jednokratna izmjena. Prve tehničke i sadržajne promjene mogu se provesti brzo, ali tražilicama treba vrijeme da ih otkriju i procijene. Tempo rezultata ovisi o početnom stanju, konkurenciji, tržištu i opsegu rada.' },
+  { q: 'Možete li garantirati prvu poziciju na Googleu?', a: 'Ne. Nitko ne može vjerodostojno jamčiti određenu poziciju u organskim rezultatima. Možemo definirati kvalitetan plan, provoditi optimizaciju i transparentno mjeriti napredak.' },
+  { q: 'Radite li SEO za cijelu Hrvatsku?', a: 'Da. Suradnju možemo voditi na daljinu s poduzetnicima iz cijele Hrvatske. Za lokalne tvrtke možemo dodatno planirati optimizaciju za Zagreb i područja na kojima stvarno pružaju usluge.' },
+  { q: 'Trebam li novu web stranicu da bih radio SEO?', a: 'Ne nužno. Prvo treba provjeriti može li postojeća stranica kvalitetno odgovoriti na potrebe korisnika i može li se tehnički unaprijediti. Redizajn ili nova izrada imaju smisla tek ako postojeće ograničenje to opravdava.' },
+  { q: 'Što trebam pripremiti za početak?', a: 'Dovoljna je adresa web stranice, kratak opis usluga ili proizvoda, područje na kojem poslujete i cilj koji želite postići. Ako već imate Google Search Console ili Analytics, ti podaci mogu pomoći u analizi.' },
+];
+const related = [
+  { href: '/seo-optimizacija-zagreb/', title: 'SEO optimizacija Zagreb', text: 'Lokalna organska vidljivost za poslovanja u Zagrebu i okolici.', label: 'Lokalno' },
+  { href: '/lokalni-seo/', title: 'Lokalni SEO', text: 'Kako vas pronaći kada kupci traže usluge u svojoj blizini.', label: 'Lokalno' },
+  { href: '/tehnicki-seo/', title: 'Tehnički SEO', text: 'Tehnička osnova za otkrivanje, indeksiranje i razumijevanje stranice.', label: 'Tehnika' },
+  { href: '/seo-za-web-trgovine/', title: 'SEO za web trgovine', text: 'Optimizacija kategorija, proizvoda i strukture e-commerce stranice.', label: 'E-commerce' },
+  { href: '/seo-za-obrte-i-male-poduzetnike/', title: 'SEO za obrte i male poduzetnike', text: 'Praktična SEO strategija za manje poslovne sustave.', label: 'Mali biznis' },
+];
 ---
-<ServicePage title={"SEO optimizacija web stranica"} description={"Tehnički i sadržajni temelji koji pomažu Googleu razumjeti vašu ponudu."} intro={"SEO nije trik niti jednokratno umetanje ključnih riječi. To je kontinuiran rad na kvaliteti, strukturi, tehničkoj ispravnosti i korisničkoj vrijednosti."} benefits={benefits} steps={steps} faq={faq} />
+<SEOServiceLanding eyebrow="SEO optimizacija · Hrvatska" title="SEO optimizacija web stranica koja ima smisla za vaše poslovanje." description="Povećajte organsku vidljivost uz tehnički SEO, istraživanje ključnih riječi, kvalitetan sadržaj i optimizaciju usmjerenu na stvarne poslovne ciljeve." intro="Dobra SEO strategija povezuje ono što vaši kupci traže s onim što vaše poslovanje kvalitetno nudi." benefits={benefits} sections={sections} steps={steps} faq={faq} related={related} area="Hrvatska" seoTitle="SEO optimizacija web stranica | BrandistiQ" seoDescription="SEO optimizacija za obrte, tvrtke i web trgovine u Hrvatskoj. Tehnički SEO, ključne riječi, sadržaj i lokalna vidljivost. Zatražite početnu procjenu." canonical="/seo-optimizacija/" />

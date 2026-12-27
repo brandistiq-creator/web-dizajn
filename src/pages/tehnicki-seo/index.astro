@@ -1,0 +1,32 @@
+---
+import SEOServiceLanding from '../../components/SEOServiceLanding.astro';
+const benefits = [
+  { title: 'Indeksiranje i otkrivanje', text: 'Provjeravamo može li Google pronaći važne stranice, razumjeti njihove kanonske verzije i pristupiti sadržaju.' },
+  { title: 'Statusni kodovi i preusmjeravanja', text: 'Tražimo neispravne poveznice, nepotrebne lance preusmjeravanja, 404 pogreške i probleme s dupliciranim URL-ovima.' },
+  { title: 'Brzina i iskustvo', text: 'Analiziramo performanse, mobilni prikaz i Core Web Vitals te predlažemo poboljšanja prema stvarnom utjecaju.' },
+  { title: 'Strukturirani podaci', text: 'Dodajemo odgovarajuće Schema.org podatke koji pomažu tražilicama razumjeti organizaciju, usluge i sadržaj.' },
+];
+const sections = [
+  { title: 'Tehnički SEO omogućuje tražilicama da razumiju web stranicu.', text: 'Kvalitetan sadržaj teško će ostvariti puni potencijal ako stranice nisu dostupne, ako se pogrešno indeksiraju ili ako tražilice ne mogu razumjeti njihovu strukturu. Tehnički SEO uklanja prepreke i stvara stabilnu osnovu za sadržajnu optimizaciju.' },
+  { title: 'Što provjeravamo tijekom tehničkog audita?', text: 'Opseg ovisi o platformi i veličini web stranice. Kod manjeg poslovnog weba fokus je na indeksiranju, canonical oznakama, sitemapu, robots pravilima, mobilnoj izvedbi i osnovnim performansama. Kod većih web trgovina dodatno analiziramo filtre, parametre URL-ova, paginaciju i upravljanje dupliciranim sadržajem.', points: ['HTTP statusni kodovi i preusmjeravanja.', 'XML sitemap i robots.txt.', 'Canonical oznake i duplicirane stranice.', 'Mobilna prilagodba i Core Web Vitals.', 'Naslovi, meta opisi i hijerarhija sadržaja.', 'Strukturirani podaci i interne poveznice.'] },
+  { title: 'Prioriteti umjesto popisa bez konteksta.', text: 'Audit nije koristan ako završi samo dugačkom tablicom upozorenja. Nalaze razvrstavamo prema ozbiljnosti, opsegu i očekivanoj koristi, uz objašnjenje što treba promijeniti i zašto. Ne preporučujemo tehničke izmjene koje nemaju smisla za konkretnu stranicu.' },
+];
+const steps = [
+  { title: 'Crawling i provjera', text: 'Pregledavamo dostupne URL-ove, indeksiranje i tehničke signale.' },
+  { title: 'Nalazi i prioriteti', text: 'Razdvajamo kritične prepreke od preporuka koje mogu pričekati.' },
+  { title: 'Implementacija', text: 'Dogovaramo i provodimo izmjene ili pripremamo jasne upute razvojnom timu.' },
+  { title: 'Kontrola', text: 'Ponovno provjeravamo ključne URL-ove i pratimo promjene.' },
+];
+const faq = [
+  { q: 'Što je tehnički SEO audit?', a: 'To je strukturirana provjera tehničkih elemenata web stranice koji utječu na otkrivanje, indeksiranje i razumijevanje sadržaja. Rezultat treba biti popis nalaza s jasnim prioritetima i preporučenim rješenjima.' },
+  { q: 'Može li tehnički SEO riješiti sve probleme s pozicijama?', a: 'Ne. Tehnički SEO uklanja tehničke prepreke, ali organska vidljivost ovisi i o kvaliteti sadržaja, relevantnosti, konkurenciji i drugim čimbenicima.' },
+  { q: 'Trebam li programera za implementaciju?', a: 'Ovisi o platformi i nalazima. Dio izmjena može se riješiti kroz CMS, dok su za složenije tehničke zahvate potrebne razvojne izmjene. Prije rada ćemo jasno navesti što je potrebno.' },
+  { q: 'Provjeravate li Core Web Vitals?', a: 'Da, kada su dostupni relevantni podaci i mjerenja. Razlikujemo laboratorijske rezultate od stvarnih korisničkih podataka te preporuke temeljimo na oba izvora.' },
+];
+const related = [
+  { href: '/seo-optimizacija/', title: 'SEO optimizacija', text: 'Povežite tehničke popravke sa širom SEO strategijom.', label: 'Glavna usluga' },
+  { href: '/seo-za-web-trgovine/', title: 'SEO za web trgovine', text: 'Posebni tehnički izazovi e-commerce stranica.', label: 'E-commerce' },
+  { href: '/lokalni-seo/', title: 'Lokalni SEO', text: 'Uskladite web stranicu s lokalnom prisutnošću.', label: 'Lokalno' },
+];
+---
+<SEOServiceLanding eyebrow="Tehnička SEO optimizacija" title="Tehnički SEO koji uklanja prepreke organskoj vidljivosti." description="Pronađite i riješite tehničke probleme koji otežavaju otkrivanje, indeksiranje i korištenje vaše web stranice." intro="Prije nego ulažete u nove tekstove i kampanje, provjerite može li vaša web stranica tehnički podržati rast." benefits={benefits} sections={sections} steps={steps} faq={faq} related={related} seoTitle="Tehnički SEO audit i optimizacija | BrandistiQ" seoDescription="Tehnički SEO audit web stranica: indeksiranje, canonical, sitemap, robots.txt, brzina, mobilna izvedba i strukturirani podaci." canonical="/tehnicki-seo/" />

@@ -1,0 +1,32 @@
+---
+import SEOServiceLanding from '../../components/SEOServiceLanding.astro';
+const benefits = [
+  { title: 'Kategorije i struktura', text: 'Organiziramo kategorije i podkategorije prema načinu na koji kupci traže proizvode.' },
+  { title: 'Stranice proizvoda', text: 'Poboljšavamo jedinstvene opise, naslove, podatke o proizvodima i korisne informacije za kupnju.' },
+  { title: 'Tehnički SEO trgovine', text: 'Analiziramo filtre, parametre, paginaciju, duplicirane URL-ove i upravljanje indeksiranjem.' },
+  { title: 'Sadržaj koji pomaže kupnji', text: 'Planiramo vodiče, usporedbe i odgovore na pitanja koja kupci imaju prije odluke.' },
+];
+const sections = [
+  { title: 'SEO web trgovine počinje dobrom strukturom kataloga.', text: 'Kupci moraju lako pronaći kategorije i proizvode, a tražilice razumjeti odnos među njima. Previše duboka navigacija, nejasni nazivi kategorija i nekontrolirano stvaranje URL-ova kroz filtre mogu otežati otkrivanje važnih stranica.' },
+  { title: 'Optimizacija kategorija i proizvoda.', text: 'Svaka važna kategorija treba imati jasan naziv, koristan uvod i proizvode koji odgovaraju namjeri kupca. Stranice proizvoda trebaju sadržavati točne i jedinstvene informacije, dostupnost i korisne specifikacije. Ne preporučujemo masovno generiranje gotovo jednakih opisa.' },
+  { title: 'Tehnički izazovi e-commerce platformi.', text: 'Web trgovine često stvaraju mnogo URL-ova kroz filtriranje, sortiranje i varijante proizvoda. Potrebno je odrediti koje stranice imaju vrijednost za pretraživanje, koje treba kanonizirati i kako spriječiti nepotrebno rasipanje resursa indeksiranja.', points: ['Hijerarhija kategorija i navigacija.', 'Canonical i pravila indeksiranja filtara.', 'Jedinstveni naslovi i opisi kategorija i proizvoda.', 'Strukturirani podaci za proizvode kada su primjenjivi.', 'Brzina, mobilno iskustvo i stabilnost stranica.', 'Sadržaj koji odgovara na pitanja kupaca.'] },
+];
+const steps = [
+  { title: 'Analiza trgovine', text: 'Pregledavamo platformu, katalog, kategorije i postojeću organsku vidljivost.' },
+  { title: 'Mapa ključnih riječi', text: 'Povezujemo komercijalne upite s kategorijama, proizvodima i vodičima.' },
+  { title: 'Tehnička i sadržajna dorada', text: 'Uređujemo prioritete koji najviše utječu na otkrivanje i korisničko iskustvo.' },
+  { title: 'Praćenje', text: 'Pratimo organske ulaske, prikaze proizvoda i relevantne konverzije.' },
+];
+const faq = [
+  { q: 'Može li SEO povećati prodaju web trgovine?', a: 'SEO može dovesti relevantnije posjetitelje koji aktivno traže proizvode, ali prodaja ovisi i o cijeni, ponudi, povjerenju, dostavi, plaćanju i korisničkom iskustvu.' },
+  { q: 'Trebam li pisati opis za svaku kategoriju?', a: 'Važne kategorije trebaju imati jedinstven i koristan sadržaj. Nije potrebno dodavati dugačke tekstove bez svrhe; sadržaj treba pomoći kupcu razumjeti ponudu.' },
+  { q: 'Što s filtrima i sortiranjem proizvoda?', a: 'Treba analizirati koje kombinacije filtara imaju stvarnu vrijednost za pretraživanje, a koje stvaraju duplicirane ili nekorisne URL-ove. Pravila ovise o platformi i strukturi trgovine.' },
+  { q: 'Radite li SEO za postojeće web trgovine?', a: 'Da. Prvo analiziramo postojeću platformu i katalog, a zatim definiramo što se može optimizirati bez nepotrebne migracije ili redizajna.' },
+];
+const related = [
+  { href: '/seo-optimizacija/', title: 'SEO optimizacija', text: 'Cjelovita SEO strategija za vaše digitalno poslovanje.', label: 'Glavna usluga' },
+  { href: '/tehnicki-seo/', title: 'Tehnički SEO', text: 'Riješite probleme indeksiranja i tehničke strukture.', label: 'Tehnika' },
+  { href: '/izrada-web-shopa/', title: 'Izrada web shopa', text: 'Ako je trgovini potrebna nova platforma ili redizajn.', label: 'Izrada' },
+];
+---
+<SEOServiceLanding eyebrow="SEO za e-commerce" title="SEO optimizacija web trgovina za bolju organsku vidljivost proizvoda." description="Optimizirajte kategorije, proizvode i tehničku strukturu web shopa kako bi kupci lakše pronašli vašu ponudu na Googleu." intro="Dobra web trgovina nije samo katalog proizvoda. Ona treba organizirati ponudu tako da kupci i tražilice razumiju što prodajete." benefits={benefits} sections={sections} steps={steps} faq={faq} related={related} seoTitle="SEO za web trgovine i web shopove | BrandistiQ" seoDescription="SEO optimizacija web trgovina: kategorije, proizvodi, tehnički SEO, filtri i sadržaj koji pomaže kupcima pronaći proizvode." canonical="/seo-za-web-trgovine/" />
