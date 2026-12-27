@@ -7,7 +7,7 @@ const projectId = process.env.SANITY_PROJECT_ID || '6qln5kfw';
 const dataset = process.env.SANITY_DATASET || 'production';
 
 export default defineConfig({
-  site: 'https://www.web-dizajn.com.hr',
+  site: 'https://web-dizajn.com.hr',
   output: 'static',
   integrations: [
     react(),
