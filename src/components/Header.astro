@@ -11,12 +11,12 @@ const path = Astro.url.pathname;
     <nav class="desktop-nav" aria-label="Glavna navigacija">
       {navigation.map((item) => <a href={item.href} class:list={{ active: path.startsWith(item.href) }}>{item.label}</a>)}
     </nav>
-    <a class="button button-small header-cta" href="/kontakt/">Zatraži ponudu <span aria-hidden="true">↗</span></a>
+    <div class="header-actions"><a class="header-phone" href="tel:+385958280800" aria-label="Nazovi +385 95 8280 800">+385 95 8280 800</a><a class="button button-small header-cta" href="/kontakt/">Zatraži ponudu <span aria-hidden="true">↗</span></a></div>
     <button class="menu-toggle" aria-label="Otvori navigaciju" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
   </div>
   <nav id="mobile-menu" class="mobile-nav" aria-label="Mobilna navigacija" hidden>
     {navigation.map((item) => <a href={item.href}>{item.label}</a>)}
-    <a href="/kontakt/" class="mobile-cta">Zatraži ponudu ↗</a>
+    <a href="tel:+385958280800">Nazovi +385 95 8280 800</a><a href="https://wa.me/385958280800" target="_blank" rel="noopener noreferrer">Pošalji WhatsApp poruku ↗</a><a href="/kontakt/" class="mobile-cta">Zatraži ponudu ↗</a>
   </nav>
 </header>
 <script>

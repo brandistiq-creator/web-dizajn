@@ -2,6 +2,7 @@
 import SEO from '../components/SEO.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import CookieConsent from '../components/CookieConsent.astro';
 import '../styles/global.css';
 const { title = 'Izrada web stranica', description, canonical, noindex = false, schema } = Astro.props;
 ---
@@ -22,5 +23,7 @@ const { title = 'Izrada web stranica', description, canonical, noindex = false, 
     <Header />
     <main id="main"><slot /></main>
     <Footer />
+    <CookieConsent />
+    <a class="whatsapp-float" href="https://wa.me/385958280800" target="_blank" rel="noopener noreferrer" aria-label="Kontaktirajte nas putem WhatsAppa">WhatsApp <span>↗</span></a>
   </body>
 </html>

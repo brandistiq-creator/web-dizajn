@@ -1,0 +1,55 @@
+---
+const measurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || '';
+---
+{measurementId && (
+  <>
+    <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Postavke kolačića" hidden>
+      <div class="cookie-banner-copy">
+        <strong>Vaša privatnost nam je važna</strong>
+        <p>Koristimo nužne tehnologije za rad stranice. Uz vašu privolu koristit ćemo Google Analytics 4 za razumijevanje posjećenosti i poboljšanje sadržaja. Analitika nije aktivna dok ne odaberete „Prihvaćam analitiku”.</p>
+        <a href="/kolacici/">Saznajte više u politici kolačića</a>
+      </div>
+      <div class="cookie-banner-actions">
+        <button type="button" class="cookie-button cookie-reject" id="cookie-reject">Samo nužni</button>
+        <button type="button" class="cookie-button cookie-accept" id="cookie-accept">Prihvaćam analitiku</button>
+      </div>
+    </div>
+    <script define:vars={{ measurementId }}>
+      const consentKey = 'web-dizajn-cookie-consent-v1';
+      const banner = document.getElementById('cookie-banner');
+      const loadAnalytics = () => {
+        if (window.__webDizajnAnalyticsLoaded) return;
+        window.__webDizajnAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ window.dataLayer.push(arguments); }
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('consent', 'default', { analytics_storage: 'granted' });
+        gtag('config', measurementId, { anonymize_ip: true });
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+        document.head.appendChild(script);
+      };
+      const savedConsent = localStorage.getItem(consentKey);
+      if (savedConsent === 'analytics') loadAnalytics();
+      else if (!savedConsent && banner) banner.hidden = false;
+      document.getElementById('cookie-accept')?.addEventListener('click', () => {
+        localStorage.setItem(consentKey, 'analytics');
+        if (banner) banner.hidden = true;
+        loadAnalytics();
+      });
+      document.getElementById('cookie-reject')?.addEventListener('click', () => {
+        localStorage.setItem(consentKey, 'necessary');
+        if (window.gtag) window.gtag('consent', 'update', { analytics_storage: 'denied' });
+        if (banner) banner.hidden = true;
+      });
+      document.getElementById('cookie-settings-link')?.addEventListener('click', (event) => {
+        event.preventDefault();
+        localStorage.removeItem(consentKey);
+        if (window.gtag) window.gtag('consent', 'update', { analytics_storage: 'denied' });
+        if (banner) banner.hidden = false;
+      });
+    </script>
+  </>
+)}
